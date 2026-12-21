@@ -37,14 +37,6 @@
 
 - Added to AddCustomFunc - Aliases
 
-## Fixed
-
-- Log create is working properly
-
-## Removed
-
-- Remove getgenv().LCLoaded
-
 ---
 
 ## [1.2 Version] - 2026-06-09
