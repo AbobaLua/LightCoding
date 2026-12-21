@@ -12,7 +12,7 @@ end
 local LightCoding = {
   Info = {
     Name = "Light coding",
-    Version = "1.23 Beta",
+    Version = "1.22-beta",
     Author = {
       Name = "AbobaLua",
       URL = "https://github.com/AbobaLua"
