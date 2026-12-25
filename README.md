@@ -29,6 +29,12 @@
    ```lua
    LightCoding:WaitForLoad()
    ```
+  #### LoadModule - Loading Module
+   Arguments - 1
+   First argument - name module to load
+   ```lua
+   LightCoding:LoadModule("Extra")
+   ```
   #### GetFunc() - Get Function
    Arguments - 1
    First Argument - Func for the get (required)
