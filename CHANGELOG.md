@@ -6,10 +6,19 @@
 
 - New Method IsLoaded()
 - New Method WaitForLoad()
+- New Method LoadModule()
+- New Module Extra
+- New Module Extra Functions
 - New Function HookRE()
 - New Function UnHookRE()
 - New Function HookMethod()
 - New Function UnHookMethod()
+- New Function Hookfunction()
+- New Function UnHookFunction()
+- New Function HookIndex()
+- New Function UnHookIndex()
+- New Function HookNewIndex()
+- New Function UnHookNewIndex()
 
 ## Deleted
 
