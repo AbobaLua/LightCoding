@@ -4,18 +4,17 @@
 
 ## Added
 
-- New Methods to LightCoding:
 - New Method IsLoaded()
 - New Method WaitForLoad()
-- New Exploit Functions:
 - New Function HookRE()
 - New Function UnHookRE()
 - New Function HookMethod()
 - New Function UnHookMethod()
 
-## Changed
+## Deleted
 
-- Now functions getgenv, getfenv, getrenv return function not table
+- Deleted all exploit executor functions (getgenv, getrawmetatable, firesignal...)
+
 ---
 
 ## [1.2 Version] - 2026-06-09
